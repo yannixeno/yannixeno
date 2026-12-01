@@ -78,4 +78,3 @@ Languages: PowerShell, Python, JavaScript/TypeScript.
 
 B.A.S. Cloud Computing at Valencia College, in progress.
 Studying for AWS Solutions Architect Associate (SAA-C03).
-Open to Cloud Engineer, Systems Administrator, and SOC Analyst roles. Orlando, remote, or hybrid.
