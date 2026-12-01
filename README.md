@@ -65,6 +65,7 @@ I'm CompTIA Security+ certified. I lead two clubs at Valencia: president of the 
 
 President, Valencia College Cyber Defense Club.
 Vice President, Valencia College AI Club. I run workshops, projects, and talks, and I'm the primary contributor to [aipuma.org](https://aipuma.org/).
+Sergeant at Arms, Toastmasters Club at Hilton Grand Vacations.
 
 ## Toolbox
 
